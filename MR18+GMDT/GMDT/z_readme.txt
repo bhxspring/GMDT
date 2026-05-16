@@ -1,0 +1,1 @@
+python -u batch_gmdt-noisyRSSC-MR18.py | Out-File output.txt

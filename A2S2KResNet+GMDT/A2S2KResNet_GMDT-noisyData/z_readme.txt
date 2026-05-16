@@ -1,0 +1,1 @@
+python -u A2S2KResNet_GMDT-noisyData1.py -d IN -e 10 -i 5 -p 3 -k 8 -vs 0.9 --noise_type gaussian --noise_level 0 >report1/output.txt 2>&1
